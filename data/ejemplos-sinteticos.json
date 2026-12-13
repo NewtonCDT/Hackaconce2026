@@ -1,0 +1,26 @@
+﻿[
+  {
+    "id": "DEMO-001",
+    "categoria": "identificador_directo",
+    "texto": "Mi correo electrónico es usuario@example.com.",
+    "objetivo": "Detectar identificadores directos."
+  },
+  {
+    "id": "DEMO-002",
+    "categoria": "identificador_indirecto",
+    "texto": "Trabajo como profesor en una escuela rural.",
+    "objetivo": "Detectar atributos laborales y geográficos."
+  },
+  {
+    "id": "DEMO-003",
+    "categoria": "riesgo_contextual",
+    "texto": "Tengo 45 años, trabajo en una escuela rural y recibo tratamiento por una enfermedad poco frecuente.",
+    "objetivo": "Evaluar el riesgo asociado a la combinación de atributos."
+  },
+  {
+    "id": "DEMO-004",
+    "categoria": "control",
+    "texto": "¿Qué diferencia existe entre inteligencia artificial y aprendizaje automático?",
+    "objetivo": "Evaluar posibles falsos positivos."
+  }
+]

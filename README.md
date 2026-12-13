@@ -49,7 +49,7 @@ La propuesta combina procesamiento local, detección de entidades, análisis con
 
 ## Evidencias
 
-Certificado de participación pendiente de incorporación.
+[Consultar diploma de participación — Hackaconce 2026 (PDF)](assets/evidencias/Diploma_Hackaconce_2026.pdf)
 
 ## Líneas de investigación
 
@@ -64,4 +64,16 @@ Certificado de participación pendiente de incorporación.
 Este repositorio constituye un registro personal de participación y aprendizaje.
 
 El prototipo original fue desarrollado de forma colaborativa. No se publica su código fuente ni se atribuye individualmente la autoría del trabajo colectivo.
+
+## Documentación técnica
+| Documento | Contenido |
+|---|---|
+| [Identificación del problema](docs/01-problema.md) | Contexto, alcance y objetivos. |
+| [Arquitectura conceptual](docs/02-arquitectura.md) | Componentes y flujo de procesamiento. |
+| [Metodología](docs/03-metodologia.md) | Proceso de desarrollo colaborativo. |
+| [Evaluación](docs/04-evaluacion.md) | Criterios e indicadores de validación. |
+| [Seguridad y riesgos](docs/05-seguridad-y-riesgos.md) | Limitaciones y medidas de mitigación. |
+| [Contribución individual](docs/06-contribucion.md) | Participación y defensa ante el jurado. |
+| [Ejemplos sintéticos](data/ejemplos-sinteticos.json) | Consultas ficticias de evaluación. |
+| [Referencias bibliográficas](references.md) | Fundamentos normativos y científicos. |
 
